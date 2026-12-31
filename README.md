@@ -1,29 +1,55 @@
-<h1 align="center">Hi 👋, I'm Aadil</h1>
-<h3 align="center">A cybersecurity student who likes to code | I go by Ault</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aulteran&label=Profile%20views&color=0e75b6&style=flat" alt="aulteran" /> </p>
-
-- 🔭 I’m currently working on [Andrims Networks](https://andrims.com)
-
-- 🌱 I’m currently learning **ReactJS, Fluttr**
-
-- 👨‍💻 All of my projects are available at [ault.andrims.com](https://ault.andrims.com) and my [github](https://github.com/Aulteran)
-
-- 💬 Ask me about **Python, Javascript, CloudFlare DevOps**
-
-- 📫 How to reach me **ault@andrims.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/aadil05_h" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="aadil05_h" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/ault" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ault" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://ault.andrims.net">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <img src="assets/banner-light.svg" width="100%" alt="Aadil Hussain. Computer engineering, homelab, photography.">
+    </picture>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://ault.andrims.net"><b>Website</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/aadil05h/"><b>LinkedIn</b></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aulteran&show_icons=true&locale=en&layout=compact" alt="aulteran" /></p>
+Hey, I'm Aadil. I also go by **Ault**.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aulteran&show_icons=true&locale=en" alt="aulteran" /></p>
+I build open-source apps that you run on your own server, so your data stays with you.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aulteran&" alt="aulteran" /></p>
+## What I'm building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/filecanopy.svg" height="40" alt="">
+      <h3><a href="https://github.com/Aulteran/FileCanopy">FileCanopy</a></h3>
+      <p>A home for your files, with AI that helps you sort them, search by meaning and ask questions about them. They stay normal files in a folder you own.</p>
+      <p><a href="https://aulteran.github.io/FileCanopy/">Take a look</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/driveloom.svg" height="40" alt="">
+      <h3><a href="https://github.com/Aulteran/DriveLoom">DriveLoom</a></h3>
+      <p>Tracks fuel, service and costs for the cars you drive, and lets you share a car with family or friends.</p>
+      <p><a href="https://aulteran.github.io/DriveLoom/">Try the demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/tallymed.svg" height="40" alt="">
+      <h3><a href="https://github.com/Aulteran/tallymed">TallyMed</a></h3>
+      <p>One place for a family's medical bills, payment plans and HSA reimbursements. Still in the works, with no stable release yet.</p>
+      <p><a href="https://aulteran.github.io/tallymed/">See the plan</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/pocketid-jellyfin.svg" height="40" alt="">
+      <h3><a href="https://github.com/Aulteran/jellyfin-plugin-pocketid">Pocket ID for Jellyfin</a></h3>
+      <p>An unofficial plugin that lets friends and family sign in to your media server with a passkey instead of another password.</p>
+      <p><a href="https://github.com/Aulteran/jellyfin-plugin-pocketid/releases/latest">Get the latest release</a></p>
+    </td>
+  </tr>
+</table>
+
+## Away from the projects
+
+I run a [homelab](https://ault.andrims.net/#homelab), where I host my own services and learn by breaking them. I also [take photos](https://ault.andrims.net/#photography): portraits, still life and travel.

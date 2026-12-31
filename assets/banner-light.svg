@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Aadil Hussain. Computer engineering, homelab, photography.">
+<rect x="1" y="1" width="1198" height="338" rx="18" fill="#faf8f4" stroke="#dcd7cc" stroke-width="2"/>
+<g fill="none" stroke="#a8560a" stroke-width="4" stroke-linecap="square">
+<path d="M48 88V48H88M1112 48H1152V88M1152 252V292H1112M88 292H48V252"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#5b5f66">
+<circle cx="117" cy="63" r="6" fill="#a8560a"/><text x="134" y="70">ault</text>
+<text x="1084" y="70" text-anchor="end">[ 001 ]</text>
+<text x="600" y="242" text-anchor="middle" font-size="24" letter-spacing="1">computer engineering / homelab / photography</text></g>
+<text x="600" y="182" text-anchor="middle" font-family="'Instrument Serif',Georgia,'Times New Roman',serif" font-size="104" fill="#17181b">Aadil <tspan font-style="italic" fill="#a8560a">Hussain</tspan></text>
+</svg>
